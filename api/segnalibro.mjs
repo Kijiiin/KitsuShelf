@@ -3,7 +3,7 @@ import { cert, initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
 import { getFirestore } from 'firebase-admin/firestore';
 import { createFirebaseStore } from '../firebase-store.mjs';
-import { handleApi } from '../server.mjs';
+import { handleApi } from '../api-routes.mjs';
 
 const { FIREBASE_WEB_API_KEY, FIREBASE_WEB_APP_ID, FIREBASE_SERVICE_ACCOUNT_JSON } = process.env;
 const json = (data,status = 200) => Response.json(data,{status,headers:{'Cache-Control':'private, no-store'}});
