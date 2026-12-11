@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="it" data-theme="atelier">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Scopri libri, tieni traccia delle tue letture e costruisci la tua libreria.">
+  <title>Segnalibro — Il tuo diario di lettura</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./catalogo.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Vai al contenuto</a>
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="workspace">
+    <header class="topbar" id="topbar"></header>
+    <main id="content" class="content" tabindex="-1"></main>
+    <footer class="site-footer"><span>Segnalibro</span><a href="https://openlibrary.org/" target="_blank" rel="noopener">Dati bibliografici da Open Library</a></footer>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript>Attiva JavaScript per utilizzare Segnalibro.</noscript>
+</body>
+</html>

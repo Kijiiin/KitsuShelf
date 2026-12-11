@@ -1,0 +1,15 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "segnalibroPosts",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "owner", "order": "ASCENDING" },
+        { "fieldPath": "at", "order": "DESCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": [
+    { "collectionGroup": "segnalibroLibraryChunks", "fieldPath": "payload", "indexes": [] }
+  ]
+}
